@@ -1,0 +1,26 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.vicmusic.app-mergeDebugResources-44:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "D:\\Android\\VicMusic-2.1\\VicMusic\\app\\src\\main\\res\\values-v31\\styles.xml",
+                    "from": {
+                        "startLines": "0",
+                        "startColumns": "11",
+                        "startOffsets": "11",
+                        "endColumns": "385",
+                        "endOffsets": "385"
+                    },
+                    "to": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "378",
+                        "endOffsets": "429"
+                    }
+                }
+            ]
+        }
+    ]
+}
