@@ -118,7 +118,7 @@ class PlaybackService:MediaLibraryService(){
                 if(prefs.getString("radioToken", "")!=token || !player.playWhenReady || player.mediaItemCount==0)continue
                 val now=(0 until player.mediaItemCount).map { player.getMediaItemAt(it).mediaId }
                 if(now!=snapshot)continue
-                val fresh=batch.filter { it.id !in seen }
+                val fresh=batch.filter { it.id !in seen && it.id !in prefs.getStringSet("blockedTracks",emptySet()).orEmpty() }
                 if(fresh.isEmpty()){retryAfter=android.os.SystemClock.elapsedRealtime()+30000;continue}
                 val ended=player.playbackState==Player.STATE_ENDED
                 val next=player.mediaItemCount

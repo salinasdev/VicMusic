@@ -4,7 +4,7 @@
             "outputFile": "com.vicmusic.app-mergeDebugResources-44:/values-v31/values-v31.xml",
             "map": [
                 {
-                    "source": "D:\\Android\\VicMusic-2.1\\VicMusic\\app\\src\\main\\res\\values-v31\\styles.xml",
+                    "source": "D:\\Android\\VicMusic-3.2\\VicMusic\\app\\src\\main\\res\\values-v31\\styles.xml",
                     "from": {
                         "startLines": "0",
                         "startColumns": "11",

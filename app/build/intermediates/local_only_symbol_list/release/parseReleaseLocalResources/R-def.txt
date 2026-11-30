@@ -1,0 +1,12 @@
+R_DEF: Internal format may change without notice
+local
+drawable logo
+id widget_artist
+id widget_next
+id widget_play
+id widget_prev
+id widget_title
+layout music_widget
+style AppTheme
+xml automotive_app_desc
+xml music_widget

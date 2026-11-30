@@ -1,12 +1,21 @@
+<div align="center">
+
 # VicMusic
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-2.1-22c55e) ![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84) ![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF)
+**Tu música, a tu manera.**
+
+[![GitHub Releases](https://img.shields.io/github/v/release/salinasdev/VicMusic?label=GitHub%20Release)](https://github.com/salinasdev/VicMusic/releases)
+[![Issues](https://img.shields.io/github/issues/salinasdev/VicMusic)](https://github.com/salinasdev/VicMusic/issues)
+
+![Versión](https://img.shields.io/badge/versi%C3%B3n-3.2-22c55e) ![Android](https://img.shields.io/badge/Android-7.0%2B-3DDC84) ![Kotlin](https://img.shields.io/badge/Kotlin-2.0.21-7F52FF)
+
+</div>
 
 **VicMusic** es un reproductor musical para Android desarrollado en Kotlin y Jetpack Compose, orientado a la escucha personalizada, la gestión de bibliotecas locales y la reproducción en segundo plano.
 
 La aplicación evoluciona desde un MVP basado en YouTube hasta un reproductor con radio inteligente, recomendaciones, letras, integración con Android y precarga temporal de contenido autorizado. No requiere una cuenta propia ni un servidor de VicMusic.
 
-## Funcionalidades actuales (2.1)
+## Funcionalidades actuales
 
 - **Fuentes:** búsqueda en YouTube y SoundCloud mediante NewPipeExtractor, Piped opcional y archivos de audio locales.
 - **Reproductor:** minirreproductor, pantalla completa, cola editable, reproducción aleatoria, repetición, avance, retroceso, pausa, parada y volumen.
@@ -16,8 +25,15 @@ La aplicación evoluciona desde un MVP basado en YouTube hasta un reproductor co
 - **Android:** reproducción en segundo plano, notificación multimedia, controles de pantalla de bloqueo, widget y soporte inicial de Android Auto.
 - **Conducción:** interfaz simplificada, búfer ampliado, precarga autorizada y recuperación ante errores de conexión.
 - **VicMusic Replay:** tiempo de escucha y estadísticas acumuladas de canciones y artistas.
+- **Interfaz:** temas claro, oscuro y automático, inicio personalizado, Explorar, widget minimalista con carátula y sección Acerca de.
 - **Copias de seguridad:** exportación y restauración local de favoritos, historial y listas en JSON.
 - **Filtro musical:** exclusión heurística de conciertos, álbumes completos, videoclips identificados y otros contenidos no deseados en recomendaciones automáticas.
+
+## Descargas y enlaces
+
+- [Descargar APK desde GitHub Releases](https://github.com/salinasdev/VicMusic/releases) (si hay un APK publicado).
+- [Código fuente](https://github.com/salinasdev/VicMusic)
+- [Reportar errores o proponer mejoras](https://github.com/salinasdev/VicMusic/issues)
 
 ## Requisitos y tecnologías
 
@@ -35,13 +51,15 @@ La aplicación evoluciona desde un MVP basado en YouTube hasta un reproductor co
 | OkHttp | 4.12.0 |
 | Coil | 2.7.0 |
 | applicationId | `com.vicmusic.app` |
-| versionName / versionCode | 2.1 / 12 |
+| versionName / versionCode | 3.2 / 15 |
 
 ## Compilación e instalación
 
+Para instalar una release publicada, descarga su APK desde GitHub y autoriza la instalación desde esa fuente si Android lo solicita. Para compilar desde el código fuente:
+
 1. Descomprime el proyecto y abre la carpeta `VicMusic` en Android Studio Ladybug o posterior.
 2. Configura JDK 17 e instala Android SDK 35.
-3. Sincroniza Gradle. Si falta el wrapper, utiliza una instalación de Gradle 8.9 y ejecuta desde la raíz:
+3. El ZIP 3.2 no incluye Gradle Wrapper. Utiliza una instalación de Gradle 8.9 y ejecuta desde la raíz; después sincroniza el proyecto:
 
    ```bash
    gradle wrapper --gradle-version 8.9
@@ -59,11 +77,33 @@ La aplicación evoluciona desde un MVP basado en YouTube hasta un reproductor co
 
 5. El APK de depuración se genera en `app/build/outputs/apk/debug/app-debug.apk`.
 
+Para generar un APK firmado, selecciona **Build → Generate Signed Bundle / APK → APK → release** en Android Studio y utiliza tu clave de firma. No publiques el keystore ni sus contraseñas. Para diagnosticar errores de Lint, ejecuta `./gradlew :app:lintVitalAnalyzeRelease --stacktrace` (en Windows, `gradlew.bat`); evita desactivar Lint como solución definitiva.
+
 Para actualizar una instalación existente sin perder datos, utiliza el mismo identificador de aplicación y la misma clave de firma. No desinstales la versión anterior; realiza una copia de seguridad antes de actualizar.
 
 Desde la versión 1.2 no es necesaria una clave de YouTube Data API para la búsqueda principal. Piped es opcional: si se utiliza, configura una URL HTTPS de una API compatible, no la URL de su interfaz web.
 
 ## Historial de versiones (changelog)
+
+### 3.2 — Acerca de VicMusic
+- Nuevo diálogo en Ajustes con logotipo, versión instalada obtenida dinámicamente y autor `salinasdev`.
+- Accesos al repositorio, releases e incidencias de GitHub.
+- VersionCode 15.
+
+### 3.1 — Minimal Widget
+- Widget oscuro redimensionable en anchura, con esquinas redondeadas e iconos vectoriales.
+- Carátula de la pista actual, con logotipo de respaldo.
+- Título y artista compactos, controles anterior, reproducción/pausa y siguiente.
+- Acceso a la aplicación desde la información musical.
+- VersionCode 14.
+
+### 3.0 — Professional Experience (Preview)
+- Rediseño de inicio y reproductor con paleta esmeralda, degradados y carruseles.
+- Temas claro, oscuro y automático; saludo según la hora y minirreproductor renovado.
+- Sección Explorar, artistas seguidos y mezclas basadas en historial y favoritos.
+- Búsqueda y ordenación de biblioteca, filtro musical opcional y bloqueo de canciones en recomendaciones.
+- Perfiles y recomendaciones todavía básicos; no constituyen un catálogo verificado.
+- VersionCode 13. El alcance completo previsto se recoge en `ROADMAP-3.0.md`.
 
 ### 2.1 — Filtro musical inteligente
 - Filtro de duración entre 60 y 600 segundos para Daily Mix, Tu mix, radio y continuación automática.
@@ -160,7 +200,7 @@ La precarga solo debe habilitarse mediante «Permitir precarga (contenido autori
 - Android Auto no está certificado. Una APK instalada manualmente puede requerir fuentes desconocidas en los ajustes de desarrollador; probar con DHU o vehículo estacionado.
 - Replay ofrece estadísticas acumuladas, no informes mensuales o anuales.
 - El historial y la persistencia de cola tienen limitaciones ligadas al ciclo de vida de la interfaz.
-- La versión 2.1 está documentada a partir del código y los README históricos; no se ha compilado ni probado en dispositivo en esta revisión.
+- La versión 3.2 se documenta a partir del código fuente y los README históricos. No se ha compilado ni probado en dispositivo en esta revisión. El error histórico de Lint en Release no se ha reproducido ni se ha confirmado su resolución.
 
 ## Hoja de ruta
 
@@ -169,7 +209,8 @@ La precarga solo debe habilitarse mediante «Permitir precarga (contenido autori
 - Recomendaciones con feedback explícito y detección de versiones duplicadas.
 - Indicador de precarga y gestión más flexible de almacenamiento.
 - Estadísticas mensuales y anuales de Replay.
-- Búsqueda y ordenación dentro de listas y favoritos.
+- Ampliar la búsqueda y ordenación de biblioteca a todas las vistas.
+- Migración progresiva a Room, widgets adicionales y comprobación de actualizaciones desde GitHub.
 - Pruebas de regresión, conectividad, Android Auto y reproducción en segundo plano.
 
 ## Dependencias, privacidad y licencias
@@ -183,3 +224,7 @@ La precarga solo debe habilitarse mediante «Permitir precarga (contenido autori
 Los datos de biblioteca se guardan localmente. Las búsquedas y solicitudes de reproducción se transmiten a las fuentes correspondientes; un operador de Piped puede conocer dichas solicitudes. El acceso y almacenamiento de contenidos están sujetos a los derechos y condiciones de cada proveedor. La ausencia de publicidad propia no garantiza ausencia de publicidad integrada en contenido externo.
 
 La licencia propia del proyecto no se ha especificado en este README. Debe definirse de forma compatible con las dependencias antes de distribuirlo.
+
+## Autor y colaboración
+
+Desarrollado por [salinasdev](https://github.com/salinasdev). Las sugerencias y los informes de errores son bienvenidos en [GitHub Issues](https://github.com/salinasdev/VicMusic/issues). Incluye versión de la app, versión de Android, pasos para reproducir el problema y registros anonimizados si están disponibles.

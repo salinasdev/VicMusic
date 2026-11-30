@@ -1,7 +1,16 @@
 R_DEF: Internal format may change without notice
 local
 drawable logo
+drawable widget_accent
+drawable widget_art_bg
+drawable widget_bg
+drawable widget_next
+drawable widget_pause
+drawable widget_play
+drawable widget_prev
+id widget_art
 id widget_artist
+id widget_info
 id widget_next
 id widget_play
 id widget_prev

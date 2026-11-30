@@ -3594,7 +3594,7 @@
                     }
                 },
                 {
-                    "source": "D:\\Android\\VicMusic-2.1\\VicMusic\\app\\src\\main\\res\\values\\styles.xml",
+                    "source": "D:\\Android\\VicMusic-3.2\\VicMusic\\app\\src\\main\\res\\values\\styles.xml",
                     "from": {
                         "startLines": "0",
                         "startColumns": "11",
@@ -7166,7 +7166,7 @@
             "outputFile": "com.vicmusic.app-debug-46:/values-v31_values-v31.arsc.flat",
             "map": [
                 {
-                    "source": "D:\\Android\\VicMusic-2.1\\VicMusic\\app\\src\\main\\res\\values-v31\\styles.xml",
+                    "source": "D:\\Android\\VicMusic-3.2\\VicMusic\\app\\src\\main\\res\\values-v31\\styles.xml",
                     "from": {
                         "startLines": "0",
                         "startColumns": "11",

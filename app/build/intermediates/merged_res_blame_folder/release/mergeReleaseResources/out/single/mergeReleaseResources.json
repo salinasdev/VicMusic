@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.vicmusic.app-release-46:/xml_automotive_app_desc.xml.flat",
+        "source": "com.vicmusic.app-main-47:/xml/automotive_app_desc.xml"
+    },
+    {
+        "merged": "com.vicmusic.app-release-46:/drawable_logo.xml.flat",
+        "source": "com.vicmusic.app-main-47:/drawable/logo.xml"
+    },
+    {
+        "merged": "com.vicmusic.app-release-46:/layout_music_widget.xml.flat",
+        "source": "com.vicmusic.app-main-47:/layout/music_widget.xml"
+    },
+    {
+        "merged": "com.vicmusic.app-release-46:/xml_music_widget.xml.flat",
+        "source": "com.vicmusic.app-main-47:/xml/music_widget.xml"
+    }
+]

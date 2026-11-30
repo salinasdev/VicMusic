@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="#182820" android:padding="10dp">
+<TextView android:id="@+id/widget_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="VicMusic" android:textColor="#42E89B" android:textSize="16sp" android:maxLines="1"/>
+<TextView android:id="@+id/widget_artist" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:maxLines="1"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<Button android:id="@+id/widget_prev" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="⏮" android:contentDescription="Anterior"/>
+<Button android:id="@+id/widget_play" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="▶" android:contentDescription="Reproducir o pausar"/>
+<Button android:id="@+id/widget_next" android:layout_width="0dp" android:layout_weight="1" android:layout_height="48dp" android:text="⏭" android:contentDescription="Siguiente"/>
+</LinearLayout></LinearLayout>
