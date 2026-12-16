@@ -1,190 +1,390 @@
 1<?xml version="1.0" encoding="utf-8"?>
 2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 3    package="com.vicmusic.app"
-4    android:versionCode="15"
-5    android:versionName="3.2" >
+4    android:versionCode="23"
+5    android:versionName="3.6.1" >
 6
 7    <uses-sdk
 8        android:minSdkVersion="24"
 9        android:targetSdkVersion="35" />
 10
 11    <uses-permission android:name="android.permission.INTERNET" />
-11-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:2:1-63
-11-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:2:18-60
+11-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:2:1-63
+11-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:2:18-60
 12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
-12-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:3:1-75
-12-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:3:18-72
+12-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:3:1-75
+12-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:3:18-72
 13    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
-13-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:4:1-76
-13-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:4:18-73
+13-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:4:1-76
+13-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:4:18-73
 14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
-14-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:5:1-72
-14-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:5:18-70
+14-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:5:1-72
+14-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:5:18-70
 15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK" />
-15-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:6:1-87
-15-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:6:18-85
+15-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:6:1-87
+15-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:6:18-85
 16    <uses-permission android:name="android.permission.WAKE_LOCK" />
-16-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:7:1-63
-16-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:7:18-61
-17
-18    <permission
-18-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
-19        android:name="com.vicmusic.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-19-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
-20        android:protectionLevel="signature" />
-20-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
-21
-22    <uses-permission android:name="com.vicmusic.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-22-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
-22-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
-23
-24    <application
-24-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:8:1-13:15
-25        android:allowBackup="false"
-25-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:8:101-128
-26        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-26-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
-27        android:debuggable="true"
-28        android:extractNativeLibs="false"
-29        android:icon="@drawable/logo"
-29-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:8:39-68
-30        android:label="VicMusic"
-30-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:8:14-38
-31        android:testOnly="true"
-32        android:theme="@style/AppTheme"
-32-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:8:69-100
-33        android:usesCleartextTraffic="false" >
-33-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:8:129-165
-34        <activity
-34-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:1-216
-35            android:name="com.vicmusic.app.MainActivity"
-35-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:11-39
-36            android:exported="true" >
-36-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:40-63
-37            <intent-filter>
-37-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:64-205
-38                <action android:name="android.intent.action.MAIN" />
-38-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:79-130
-38-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:87-128
-39
-40                <category android:name="android.intent.category.LAUNCHER" />
-40-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:130-189
-40-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:9:140-187
-41            </intent-filter>
-42        </activity>
-43
-44        <service
-44-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:1-286
-45            android:name="com.vicmusic.app.PlaybackService"
-45-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:10-41
-46            android:exported="true"
-46-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:88-111
-47            android:foregroundServiceType="mediaPlayback" >
-47-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:42-87
-48            <intent-filter>
-48-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:112-276
-49                <action android:name="androidx.media3.session.MediaLibraryService" />
-49-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:127-195
-49-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:135-193
-50                <action android:name="android.media.browse.MediaBrowserService" />
-50-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:195-260
-50-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:10:203-258
-51            </intent-filter>
-52        </service>
-53
-54        <meta-data
-54-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:11:1-111
-55            android:name="com.google.android.gms.car.application"
-55-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:11:12-65
-56            android:resource="@xml/automotive_app_desc" />
-56-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:11:66-109
-57
-58        <receiver
-58-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:1-263
-59            android:name="com.vicmusic.app.MusicWidget"
-59-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:11-38
-60            android:exported="false" >
-60-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:39-63
-61            <intent-filter>
-61-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:64-161
-62                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
-62-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:79-145
-62-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:87-143
-63            </intent-filter>
-64
-65            <meta-data
-65-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:161-252
-66                android:name="android.appwidget.provider"
-66-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:172-213
-67                android:resource="@xml/music_widget" />
-67-->D:\Android\VicMusic-3.2\VicMusic\app\src\main\AndroidManifest.xml:12:214-250
-68        </receiver>
-69
-70        <provider
-70-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
-71            android:name="androidx.startup.InitializationProvider"
-71-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
-72            android:authorities="com.vicmusic.app.androidx-startup"
-72-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
-73            android:exported="false" >
-73-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
-74            <meta-data
-74-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
-75                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-75-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
-76                android:value="androidx.startup" />
-76-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
-77            <meta-data
-77-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
-78                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-78-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
-79                android:value="androidx.startup" />
-79-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
-80            <meta-data
-80-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
-81                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-81-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
-82                android:value="androidx.startup" />
-82-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
-83        </provider>
-84
-85        <receiver
-85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
-86            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
-87            android:directBootAware="false"
-87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
-88            android:enabled="true"
-88-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
-89            android:exported="true"
-89-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
-90            android:permission="android.permission.DUMP" >
-90-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
-91            <intent-filter>
-91-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
-92                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
-92-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
-93            </intent-filter>
-94            <intent-filter>
-94-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
-95                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
-95-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
-96            </intent-filter>
-97            <intent-filter>
-97-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
-98                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
-98-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
-99            </intent-filter>
-100            <intent-filter>
-100-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
-101                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
-101-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
-102            </intent-filter>
-103        </receiver>
-104    </application>
-105
-106</manifest>
+16-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:7:1-63
+16-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:7:18-61
+17    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+17-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:25:5-81
+17-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:25:22-78
+18
+19    <permission
+19-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+20        android:name="com.vicmusic.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+20-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+21        android:protectionLevel="signature" />
+21-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+22
+23    <uses-permission android:name="com.vicmusic.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+23-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+23-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+24
+25    <application
+25-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:1-13:15
+26        android:allowBackup="false"
+26-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:101-128
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.13.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\583642064e541a0c6f2f94536b1165e6\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+28        android:debuggable="true"
+29        android:extractNativeLibs="false"
+30        android:icon="@drawable/logo"
+30-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:39-68
+31        android:label="VicMusic"
+31-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:14-38
+32        android:networkSecurityConfig="@xml/network_security_config"
+32-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:166-226
+33        android:testOnly="true"
+34        android:theme="@style/AppTheme"
+34-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:69-100
+35        android:usesCleartextTraffic="false" >
+35-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:8:129-165
+36        <activity
+36-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:1-216
+37            android:name="com.vicmusic.app.MainActivity"
+37-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:11-39
+38            android:exported="true" >
+38-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:40-63
+39            <intent-filter>
+39-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:64-205
+40                <action android:name="android.intent.action.MAIN" />
+40-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:79-130
+40-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:87-128
+41
+42                <category android:name="android.intent.category.LAUNCHER" />
+42-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:130-189
+42-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:9:140-187
+43            </intent-filter>
+44        </activity>
+45
+46        <service
+46-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:1-286
+47            android:name="com.vicmusic.app.PlaybackService"
+47-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:10-41
+48            android:exported="true"
+48-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:88-111
+49            android:foregroundServiceType="mediaPlayback" >
+49-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:42-87
+50            <intent-filter>
+50-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:112-276
+51                <action android:name="androidx.media3.session.MediaLibraryService" />
+51-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:127-195
+51-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:135-193
+52                <action android:name="android.media.browse.MediaBrowserService" />
+52-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:195-260
+52-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:10:203-258
+53            </intent-filter>
+54        </service>
+55
+56        <meta-data
+56-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:11:1-111
+57            android:name="com.google.android.gms.car.application"
+57-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:11:12-65
+58            android:resource="@xml/automotive_app_desc" />
+58-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:11:66-109
+59
+60        <receiver
+60-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:1-263
+61            android:name="com.vicmusic.app.MusicWidget"
+61-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:11-38
+62            android:exported="false" >
+62-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:39-63
+63            <intent-filter>
+63-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:64-161
+64                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+64-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:79-145
+64-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:87-143
+65            </intent-filter>
+66
+67            <meta-data
+67-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:161-252
+68                android:name="android.appwidget.provider"
+68-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:172-213
+69                android:resource="@xml/music_widget" />
+69-->D:\repos\VicMusic\VicMusic\app\src\main\AndroidManifest.xml:12:214-250
+70        </receiver>
+71
+72        <provider
+72-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:29:9-37:20
+73            android:name="androidx.startup.InitializationProvider"
+73-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:30:13-67
+74            android:authorities="com.vicmusic.app.androidx-startup"
+74-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:31:13-68
+75            android:exported="false" >
+75-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:32:13-37
+76            <meta-data
+76-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:34:13-36:52
+77                android:name="androidx.work.WorkManagerInitializer"
+77-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:35:17-68
+78                android:value="androidx.startup" />
+78-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:36:17-49
+79            <meta-data
+79-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+80                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+80-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+81                android:value="androidx.startup" />
+81-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\fbadf3cf12f12148cbaea21f16df00f7\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+82            <meta-data
+82-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+83                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+83-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+84                android:value="androidx.startup" />
+84-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\8903f1eaf9d76eb748f3ff6e9424de82\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+85            <meta-data
+85-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+86                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+86-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+87                android:value="androidx.startup" />
+87-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+88        </provider>
+89
+90        <service
+90-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:39:9-45:35
+91            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+91-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:40:13-88
+92            android:directBootAware="false"
+92-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:41:13-44
+93            android:enabled="@bool/enable_system_alarm_service_default"
+93-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:42:13-72
+94            android:exported="false" />
+94-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:43:13-37
+95        <service
+95-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:46:9-52:35
+96            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+96-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:47:13-84
+97            android:directBootAware="false"
+97-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:48:13-44
+98            android:enabled="@bool/enable_system_job_service_default"
+98-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:49:13-70
+99            android:exported="true"
+99-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:50:13-36
+100            android:permission="android.permission.BIND_JOB_SERVICE" />
+100-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:51:13-69
+101        <service
+101-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:53:9-59:35
+102            android:name="androidx.work.impl.foreground.SystemForegroundService"
+102-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:54:13-81
+103            android:directBootAware="false"
+103-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:55:13-44
+104            android:enabled="@bool/enable_system_foreground_service_default"
+104-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:56:13-77
+105            android:exported="false" />
+105-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:57:13-37
+106
+107        <receiver
+107-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:61:9-66:35
+108            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+108-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:62:13-88
+109            android:directBootAware="false"
+109-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:63:13-44
+110            android:enabled="true"
+110-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:64:13-35
+111            android:exported="false" />
+111-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:65:13-37
+112        <receiver
+112-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:67:9-77:20
+113            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+113-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:68:13-106
+114            android:directBootAware="false"
+114-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:69:13-44
+115            android:enabled="false"
+115-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:70:13-36
+116            android:exported="false" >
+116-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:71:13-37
+117            <intent-filter>
+117-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:73:13-76:29
+118                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+118-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:17-87
+118-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:25-84
+119                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+119-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:17-90
+119-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:25-87
+120            </intent-filter>
+121        </receiver>
+122        <receiver
+122-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:78:9-88:20
+123            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+123-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:79:13-104
+124            android:directBootAware="false"
+124-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:80:13-44
+125            android:enabled="false"
+125-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:81:13-36
+126            android:exported="false" >
+126-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:82:13-37
+127            <intent-filter>
+127-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:84:13-87:29
+128                <action android:name="android.intent.action.BATTERY_OKAY" />
+128-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:17-77
+128-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:25-74
+129                <action android:name="android.intent.action.BATTERY_LOW" />
+129-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:17-76
+129-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:25-73
+130            </intent-filter>
+131        </receiver>
+132        <receiver
+132-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:89:9-99:20
+133            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+133-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:90:13-104
+134            android:directBootAware="false"
+134-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:91:13-44
+135            android:enabled="false"
+135-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:92:13-36
+136            android:exported="false" >
+136-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:93:13-37
+137            <intent-filter>
+137-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:95:13-98:29
+138                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+138-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:17-83
+138-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:25-80
+139                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+139-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:17-82
+139-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:25-79
+140            </intent-filter>
+141        </receiver>
+142        <receiver
+142-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:100:9-109:20
+143            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+143-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:101:13-103
+144            android:directBootAware="false"
+144-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:102:13-44
+145            android:enabled="false"
+145-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:103:13-36
+146            android:exported="false" >
+146-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:104:13-37
+147            <intent-filter>
+147-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:106:13-108:29
+148                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+148-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:17-79
+148-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:25-76
+149            </intent-filter>
+150        </receiver>
+151        <receiver
+151-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:110:9-121:20
+152            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+152-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:111:13-88
+153            android:directBootAware="false"
+153-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:112:13-44
+154            android:enabled="false"
+154-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:113:13-36
+155            android:exported="false" >
+155-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:114:13-37
+156            <intent-filter>
+156-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:116:13-120:29
+157                <action android:name="android.intent.action.BOOT_COMPLETED" />
+157-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:117:17-79
+157-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:117:25-76
+158                <action android:name="android.intent.action.TIME_SET" />
+158-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:17-73
+158-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:25-70
+159                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+159-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:17-81
+159-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:25-78
+160            </intent-filter>
+161        </receiver>
+162        <receiver
+162-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:122:9-131:20
+163            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+163-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:123:13-99
+164            android:directBootAware="false"
+164-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:124:13-44
+165            android:enabled="@bool/enable_system_alarm_service_default"
+165-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:125:13-72
+166            android:exported="false" >
+166-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:126:13-37
+167            <intent-filter>
+167-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:128:13-130:29
+168                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+168-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:17-98
+168-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:25-95
+169            </intent-filter>
+170        </receiver>
+171        <receiver
+171-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:132:9-142:20
+172            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+172-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:133:13-78
+173            android:directBootAware="false"
+173-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:134:13-44
+174            android:enabled="true"
+174-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:135:13-35
+175            android:exported="true"
+175-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:136:13-36
+176            android:permission="android.permission.DUMP" >
+176-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:137:13-57
+177            <intent-filter>
+177-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:139:13-141:29
+178                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+178-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:17-88
+178-->[androidx.work:work-runtime:2.10.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\808c4e6f93d833da35f0c6e41ce947f9\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:25-85
+179            </intent-filter>
+180        </receiver>
+181
+182        <service
+182-->[androidx.room:room-runtime:2.6.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\d964d0878bb7ec8764d7a4c4eedcfab5\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+183            android:name="androidx.room.MultiInstanceInvalidationService"
+183-->[androidx.room:room-runtime:2.6.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\d964d0878bb7ec8764d7a4c4eedcfab5\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+184            android:directBootAware="true"
+184-->[androidx.room:room-runtime:2.6.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\d964d0878bb7ec8764d7a4c4eedcfab5\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+185            android:exported="false" />
+185-->[androidx.room:room-runtime:2.6.1] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\d964d0878bb7ec8764d7a4c4eedcfab5\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+186
+187        <receiver
+187-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+188            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+188-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+189            android:directBootAware="false"
+189-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+190            android:enabled="true"
+190-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+191            android:exported="true"
+191-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+192            android:permission="android.permission.DUMP" >
+192-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+193            <intent-filter>
+193-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+194                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+194-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+194-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+195            </intent-filter>
+196            <intent-filter>
+196-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+197                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+197-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+197-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+198            </intent-filter>
+199            <intent-filter>
+199-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+200                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+200-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+200-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+201            </intent-filter>
+202            <intent-filter>
+202-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+203                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+203-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\Víctor\.gradle\caches\9.6.0\transforms\03a30b13500cd78ec73528eeda045c25\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+204            </intent-filter>
+205        </receiver>
+206    </application>
+207
+208</manifest>

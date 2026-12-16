@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.vicmusic.app-mergeDebugResources-44:/values-af/values-af.xml",
+            "outputFile": "com.vicmusic.app-mergeDebugResources-55:/values-af/values-af.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Víctor\\.gradle\\caches\\9.6.0\\transforms\\e1230147cca542514d4c2798b1c27957\\transformed\\ui-release\\res\\values-af\\values-af.xml",

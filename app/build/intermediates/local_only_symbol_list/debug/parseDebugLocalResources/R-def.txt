@@ -19,3 +19,4 @@ layout music_widget
 style AppTheme
 xml automotive_app_desc
 xml music_widget
+xml network_security_config

@@ -49,7 +49,7 @@ class PlaybackService:MediaLibraryService(){
                 val now=android.os.SystemClock.elapsedRealtime()
                 val t=player.currentMediaItem?.let{track(it)}
                 if(t?.id!=lastId){lastId=t?.id.orEmpty();accumulated=0}
-                if(player.isPlaying && t!=null){accumulated+=(now-last).coerceIn(0,1500);if(accumulated>=5000){record(prefs,t,accumulated);accumulated=0}}
+                if(player.isPlaying && t!=null && !t.id.startsWith("podcast:")){accumulated+=(now-last).coerceIn(0,1500);if(accumulated>=5000){record(prefs,t,accumulated);accumulated=0}}
                 last=now
                 if(player.playerError==null){if(player.isPlaying){retry=0;failedId=""};continue}
                 if(!player.playWhenReady || t==null)continue
@@ -59,10 +59,19 @@ class PlaybackService:MediaLibraryService(){
                 if(!online && !t.id.startsWith("local:"))continue
                 if(now<nextRetry)continue
                 if(retry<3){retry++;nextRetry=now+retry*5000;player.prepare()}
-                else if(player.hasNextMediaItem()){player.seekToNextMediaItem();player.prepare();retry=0;failedId=""}
+                else if(!t.id.startsWith("podcast:") && player.hasNextMediaItem()){player.seekToNextMediaItem();player.prepare();retry=0;failedId=""}
                 else {player.pause()}
             }
         }
+        val podcasts=PodcastStore(this)
+        fun savePodcast(p:Player){val id=p.currentMediaItem?.mediaId ?: return;if(id.startsWith("podcast:") && p.playbackState!=Player.STATE_IDLE)podcasts.save(id,p.currentPosition,p.duration,p.playbackState==Player.STATE_ENDED)}
+        player.addListener(object:Player.Listener{
+            override fun onPositionDiscontinuity(oldPosition:Player.PositionInfo,newPosition:Player.PositionInfo,reason:Int){val old=oldPosition.mediaItem?.mediaId.orEmpty();val next=newPosition.mediaItem?.mediaId.orEmpty();if(old.startsWith("podcast:") && old!=next){podcasts.save(old,oldPosition.positionMs,0,reason==Player.DISCONTINUITY_REASON_AUTO_TRANSITION)} }
+            override fun onIsPlayingChanged(isPlaying:Boolean){if(!isPlaying)savePodcast(player)}
+            override fun onPlaybackStateChanged(playbackState:Int){if(playbackState==Player.STATE_ENDED)savePodcast(player)}
+            override fun onMediaItemTransition(mediaItem:MediaItem?,reason:Int){if(mediaItem?.mediaId?.startsWith("podcast:")==true){prefs.edit().remove("radioToken").apply();if(reason==Player.MEDIA_ITEM_TRANSITION_REASON_AUTO){val pos=podcasts.position(mediaItem.mediaId);if(pos>0)player.seekTo(pos)}}else player.setPlaybackSpeed(1f)}
+        })
+        radioScope.launch {while(isActive){delay(5000);if(player.isPlaying)savePodcast(player)}}
         val intent=PendingIntent.getActivity(this,0,Intent(this,MainActivity::class.java),PendingIntent.FLAG_IMMUTABLE or PendingIntent.FLAG_UPDATE_CURRENT)
         session=MediaLibrarySession.Builder(this,player,CarLibrary(this)).setSessionActivity(intent).build()
         radioScope.launch {
@@ -111,7 +120,7 @@ class PlaybackService:MediaLibraryService(){
                 val remaining=player.mediaItemCount-player.currentMediaItemIndex-1
                 if(remaining>3 || android.os.SystemClock.elapsedRealtime()<retryAfter)continue
                 val seed=player.currentMediaItem?.let { track(it) } ?: continue
-                if(seed.id.startsWith("local:"))continue
+                if(seed.id.startsWith("local:") || seed.id.startsWith("podcast:"))continue
                 val snapshot=(0 until player.mediaItemCount).map { player.getMediaItemAt(it).mediaId }
                 seen.addAll(snapshot)
                 val batch=try { Sources.radio(seed,prefs.getString("endpoint", "").orEmpty(),seen.toSet()) } catch(e:CancellationException){throw e} catch(e:Exception){emptyList()}
@@ -129,5 +138,5 @@ class PlaybackService:MediaLibraryService(){
         }
     }
     override fun onGetSession(controllerInfo:MediaSession.ControllerInfo):MediaLibrarySession?=session
-    override fun onDestroy(){getSharedPreferences("vicmusic",Context.MODE_PRIVATE).edit().remove("sleepDeadline").apply();radioScope.cancel();equalizer?.release();session?.let { it.player.release();it.release() };session=null;preload?.close();preload=null;super.onDestroy()}
+    override fun onDestroy(){getSharedPreferences("vicmusic",Context.MODE_PRIVATE).edit().remove("sleepDeadline").apply();radioScope.cancel();equalizer?.release();session?.let { it.player.let{p->if(p.currentMediaItem?.mediaId?.startsWith("podcast:")==true && p.playbackState!=Player.STATE_IDLE)PodcastStore(this).save(p.currentMediaItem!!.mediaId,p.currentPosition,p.duration,p.playbackState==Player.STATE_ENDED);p.release()};it.release() };session=null;preload?.close();preload=null;super.onDestroy()}
 }

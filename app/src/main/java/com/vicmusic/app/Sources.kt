@@ -20,7 +20,7 @@ object Sources {
             request.headers().forEach { (k,vs)->vs.forEach { b.addHeader(k,it) } }
             return http.newCall(b.build()).execute().use { r -> Response(r.code,r.message,r.headers.toMultimap(),r.body?.string().orEmpty(),r.request.url.toString()) }
         }
-    }); true }
+    }, org.schabi.newpipe.extractor.localization.Localization("es", "ES"), org.schabi.newpipe.extractor.localization.ContentCountry("ES")); true }
     private fun directSearch(q:String, soundcloud:Boolean):List<Track>{
         check(initialized)
         val service=if(soundcloud) ServiceList.SoundCloud else ServiceList.YouTube
@@ -29,6 +29,40 @@ object Sources {
             val id=if(soundcloud) "sc:${item.url}" else service.streamLHFactory.getId(item.url)
             Track(id,item.name,item.uploaderName.orEmpty(),item.thumbnails.firstOrNull()?.url.orEmpty(),item.duration)
         }
+    }
+    internal suspend fun podcastSearch(q:String):List<Podcast> = withContext(Dispatchers.IO){
+        check(initialized)
+        val ex=ServiceList.YouTube.getSearchExtractor(q);ex.fetchPage()
+        ex.initialPage.items.mapNotNull { item -> when(item) {
+            is org.schabi.newpipe.extractor.playlist.PlaylistInfoItem -> Podcast(item.url,item.name,"","YouTube")
+            is org.schabi.newpipe.extractor.channel.ChannelInfoItem -> Podcast(item.url,item.name,"","YouTube")
+            else -> null
+        }}.distinctBy{it.feed}
+    }
+    internal suspend fun podcastFeed(s:Podcast):Pair<Podcast,List<Episode>> = withContext(Dispatchers.IO){
+        check(initialized)
+        val uri=android.net.Uri.parse(s.feed)
+        val (name,tracks)=if(uri.getQueryParameter("list")!=null) importPlaylist(s.feed,60) else {
+            val streamsOnly=uri.path.orEmpty().trimEnd('/').endsWith("/streams")
+            val channelUrl=if(streamsOnly) s.feed.trimEnd('/').removeSuffix("/streams") else s.feed
+            val ex=ServiceList.YouTube.getChannelExtractor(channelUrl);ex.fetchPage()
+            val out=mutableListOf<Track>()
+            // Channel tabs expose uploads in recent NewPipe versions.
+            val liveTabs=ex.tabs.filter { tab -> tab.contentFilters.any { it.equals("livestreams",true) || it.equals("streams",true) || it.equals("live",true) } || tab.url.trimEnd('/').endsWith("/streams") }
+            val tabs=if(streamsOnly) liveTabs else liveTabs + ex.tabs.filterNot { it in liveTabs }
+            for(tab in tabs){
+                val tx=ServiceList.YouTube.getChannelTabExtractor(tab);tx.fetchPage()
+                var page=tx.initialPage
+                for(i in 0 until 2){
+                    out.addAll(page.items.filterIsInstance<StreamInfoItem>().mapNotNull { item -> runCatching { Track(ServiceList.YouTube.streamLHFactory.getId(item.url),item.name,item.uploaderName.orEmpty(),item.thumbnails.firstOrNull()?.url.orEmpty(),item.duration) }.getOrNull() })
+                    if(page.hasNextPage() && out.size<60) page=tx.getPage(page.nextPage) else break
+                }
+                if(out.size>=60)break
+            }
+            (ex.name + if(streamsOnly) " · Directos" else "") to out.distinctBy{it.id}.take(60)
+        }
+        val podcast=s.copy(title=name,art=s.art.ifBlank{tracks.firstOrNull()?.image.orEmpty()},author="YouTube")
+        podcast to tracks.map{Episode(podcast,it.id,it.title,"vicmusic://track/${it.id}",durationSeconds=it.durationSeconds,art=it.image)}
     }
     suspend fun search(q:String,endpoint:String):List<Track> = supervisorScope {
         val yt=async(Dispatchers.IO){runCatching { directSearch(q,false) }.getOrElse { e -> if(e is CancellationException)throw e; if(endpoint.isNotBlank())pipedSearch(q,endpoint) else emptyList() }}
@@ -63,7 +97,7 @@ object Sources {
             t.copy(durationSeconds=info.duration).takeIf { MusicFilter.accept(it) && MusicFilter.titleAllowed(info.name) }
         } catch(e:CancellationException){throw e} catch(e:Exception){null}
     }
-    suspend fun importPlaylist(url:String):Pair<String,List<Track>> = withContext(Dispatchers.IO){
+    suspend fun importPlaylist(url:String,limit:Int=500):Pair<String,List<Track>> = withContext(Dispatchers.IO){
         check(initialized)
         val uri=android.net.Uri.parse(url)
         require(uri.scheme=="https" && uri.host in listOf("www.youtube.com","youtube.com","music.youtube.com","m.youtube.com","youtu.be")) { "Introduce un enlace HTTPS de YouTube" }
@@ -75,10 +109,10 @@ object Sources {
         val out=mutableListOf<Track>()
         repeat(10){
             out.addAll(page.items.filterIsInstance<StreamInfoItem>().mapNotNull { item->runCatching { Track(ServiceList.YouTube.streamLHFactory.getId(item.url),item.name,item.uploaderName.orEmpty(),item.thumbnails.firstOrNull()?.url.orEmpty(),item.duration) }.getOrNull() })
-            if(!page.hasNextPage() || out.size>=500)return@withContext ex.name to out.distinctBy{it.id}.take(500)
+            if(!page.hasNextPage() || out.size>=limit)return@withContext ex.name to out.distinctBy{it.id}.take(limit)
             page=ex.getPage(page.nextPage)
         }
-        ex.name to out.distinctBy{it.id}.take(500)
+        ex.name to out.distinctBy{it.id}.take(limit)
     }
     fun resolve(id:String,endpoint:String,quality:String="Alta"):String {
         try {

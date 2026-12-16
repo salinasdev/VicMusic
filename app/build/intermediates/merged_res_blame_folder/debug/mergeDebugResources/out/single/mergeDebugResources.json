@@ -1,46 +1,50 @@
 [
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_accent.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_accent.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\xml_music_widget.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\xml\\music_widget.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_art_bg.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_art_bg.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_accent.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_accent.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_logo.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/logo.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_pause.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_pause.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/xml_music_widget.xml.flat",
-        "source": "com.vicmusic.app-main-48:/xml/music_widget.xml"
+        "merged": "com.vicmusic.app-debug-57:/xml_network_security_config.xml.flat",
+        "source": "com.vicmusic.app-main-59:/xml/network_security_config.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/xml_automotive_app_desc.xml.flat",
-        "source": "com.vicmusic.app-main-48:/xml/automotive_app_desc.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\xml_automotive_app_desc.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\xml\\automotive_app_desc.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_prev.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_prev.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_play.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_play.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_pause.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_pause.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_next.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_next.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_bg.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_bg.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_prev.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_prev.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_play.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_play.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_logo.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\logo.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/drawable_widget_next.xml.flat",
-        "source": "com.vicmusic.app-main-48:/drawable/widget_next.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_bg.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_bg.xml"
     },
     {
-        "merged": "com.vicmusic.app-debug-46:/layout_music_widget.xml.flat",
-        "source": "com.vicmusic.app-main-48:/layout/music_widget.xml"
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\layout_music_widget.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\layout\\music_widget.xml"
+    },
+    {
+        "merged": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-debug-57:\\drawable_widget_art_bg.xml.flat",
+        "source": "C:\\Users\\Víctor\\.gradle\\daemon\\9.6.0\\com.vicmusic.app-main-59:\\drawable\\widget_art_bg.xml"
     }
 ]

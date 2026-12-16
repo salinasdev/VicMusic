@@ -1,9 +1,9 @@
-#Mon Nov 30 21:48:48 CET 2026
-base.0=D\:\\Android\\VicMusic-3.2\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
-base.1=D\:\\Android\\VicMusic-3.2\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
-base.2=D\:\\Android\\VicMusic-3.2\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\8\\classes.dex
-base.3=D\:\\Android\\VicMusic-3.2\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
-base.4=D\:\\Android\\VicMusic-3.2\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes3.dex
+#Wed Dec 16 22:02:39 CET 2026
+base.0=D\:\\repos\\VicMusic\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
+base.1=D\:\\repos\\VicMusic\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
+base.2=D\:\\repos\\VicMusic\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\8\\classes.dex
+base.3=D\:\\repos\\VicMusic\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes2.dex
+base.4=D\:\\repos\\VicMusic\\VicMusic\\app\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes3.dex
 path.0=classes.dex
 path.1=0/classes.dex
 path.2=8/classes.dex

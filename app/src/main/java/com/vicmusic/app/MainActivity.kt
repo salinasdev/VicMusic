@@ -125,7 +125,7 @@ class MainActivity:ComponentActivity(){ override fun onCreate(savedInstanceState
         prefs.edit().putString("radioToken",if(radio) java.util.UUID.randomUUID().toString() else "").apply()
         if(radio)c.repeatMode=Player.REPEAT_MODE_OFF
         playJob?.cancel(); current=t; queue=tracks; playbackError=""; loadingAudio=true
-        c.stop(); c.clearMediaItems()
+        c.stop(); c.clearMediaItems(); c.setPlaybackSpeed(1f)
         playJob=scope.launch { try {
             val ordered=tracks.ifEmpty { listOf(t) }
             val items=ordered.map { media(it) }
@@ -179,9 +179,9 @@ class MainActivity:ComponentActivity(){ override fun onCreate(savedInstanceState
         var attempted=""
         while(true){
             val t=c.currentMediaItem?.let { track(it) }
-            if(t!=null && c.isPlaying && t.id!=previous){previous=t.id;history=(listOf(t)+history.filter { it.id!=t.id }).take(100);prefs.edit().putString("history",encode(history)).apply()}
-            if(c.mediaItemCount>0) prefs.edit().putString("lastQueue",encode((0 until c.mediaItemCount).map { track(c.getMediaItemAt(it)) })).putInt("lastIndex",c.currentMediaItemIndex).putLong("lastPosition",c.currentPosition).apply()
-            if(prefs.getString("radioToken", "").isNullOrEmpty() && autoplay && t!=null && !t.id.startsWith("local:") && c.playbackState==Player.STATE_ENDED && attempted!=t.id){
+            if(t!=null && !t.id.startsWith("podcast:") && c.isPlaying && t.id!=previous){previous=t.id;history=(listOf(t)+history.filter { it.id!=t.id }).take(100);prefs.edit().putString("history",encode(history)).apply()}
+            if(c.mediaItemCount>0 && t?.id?.startsWith("podcast:")!=true) prefs.edit().putString("lastQueue",encode((0 until c.mediaItemCount).map { track(c.getMediaItemAt(it)) })).putInt("lastIndex",c.currentMediaItemIndex).putLong("lastPosition",c.currentPosition).apply()
+            if(prefs.getString("radioToken", "").isNullOrEmpty() && autoplay && t!=null && !t.id.startsWith("local:") && !t.id.startsWith("podcast:") && c.playbackState==Player.STATE_ENDED && attempted!=t.id){
                 attempted=t.id
                 val related=runCatching { Sources.radio(t,api,emptySet()) }.getOrDefault(emptyList()).filter { candidate -> (0 until c.mediaItemCount).none { c.getMediaItemAt(it).mediaId==candidate.id } }
                 if(c.currentMediaItem?.mediaId==t.id && c.playbackState==Player.STATE_ENDED && related.isNotEmpty()){val next=c.mediaItemCount;c.addMediaItems(related.map { media(it) });c.seekTo(next,0);c.prepare();c.play()}
@@ -190,10 +190,12 @@ class MainActivity:ComponentActivity(){ override fun onCreate(savedInstanceState
         }
     }
     BackHandler(expanded || driving || tab=="Perfil"){if(driving)driving=false else if(expanded)expanded=false else tab="Buscar"}
-    Scaffold(topBar={ if(!expanded && !driving) TopAppBar(title={Row(verticalAlignment=Alignment.CenterVertically){Image(painterResource(R.drawable.logo),"VicMusic",Modifier.size(38.dp));Spacer(Modifier.width(8.dp));Text("VicMusic",color=Green)}},actions={TextButton(onClick={audioSettings=true}){Text("Audio")};TextButton(onClick={integration=true}){Text("Android")};TextButton(onClick={settings=true}){Text("Ajustes")}}) },bottomBar={ if(!expanded && !driving) Column { if(player!=null) MiniPlayer(player,{expanded=true}); NavigationBar { listOf("Inicio","Buscar","Explorar","Biblioteca","Local").forEach { n->NavigationBarItem(selected=tab==n,onClick={tab=n;selectedList=null;expanded=false},icon={Text(when(n){"Inicio"->"⌂";"Buscar"->"⌕";"Explorar"->"◈";"Local"->"▣";else->"♫"})},label={Text(n)}) } } } }) { padding ->
+    Scaffold(topBar={ if(!expanded && !driving) TopAppBar(title={Row(verticalAlignment=Alignment.CenterVertically){Image(painterResource(R.drawable.logo),"VicMusic",Modifier.size(38.dp));Spacer(Modifier.width(8.dp));Text("VicMusic",color=Green)}},actions={TextButton(onClick={audioSettings=true}){Text("Audio")};TextButton(onClick={integration=true}){Text("Android")};TextButton(onClick={settings=true}){Text("Ajustes")}}) },bottomBar={ if(!expanded && !driving) Column { if(player!=null) MiniPlayer(player,{expanded=true}); NavigationBar { listOf("Inicio","Buscar","Explorar","Podcasts","Biblioteca","Local").forEach { n->NavigationBarItem(selected=tab==n,onClick={tab=n;selectedList=null;expanded=false},icon={Text(when(n){"Inicio"->"⌂";"Buscar"->"⌕";"Explorar"->"◈";"Podcasts"->"◉";"Local"->"▣";else->"♫"})},label={Text(if(n=="Biblioteca") "Biblio." else n,maxLines=1,softWrap=false,overflow=TextOverflow.Ellipsis,style=MaterialTheme.typography.labelSmall)}) } } } }) { padding ->
         Column(Modifier.fillMaxSize().padding(padding)) {
             if(driving && player!=null){DriveScreen(player,{driving=false},{if(favorites.isNotEmpty())play(favorites.first(),favorites,true)},{player.currentMediaItem?.let{val t=track(it);play(t,listOf(t),radio=true)}});return@Column}
+            if(expanded && player!=null && player.currentMediaItem?.mediaId?.startsWith("podcast:")==true){PodcastPlayer(player){expanded=false};return@Column}
             if(expanded && player!=null) { FullPlayer(player, favorites, {favorite(it)}, {expanded=false}, {showQueue=true}, {add=it;listName=""}, {play(it,listOf(it),radio=true)}, {prefs.edit().putString("radioToken", "").apply()}, {prefs.getString("radioToken", "").orEmpty().isNotEmpty()}); return@Column }
+            if(tab=="Podcasts"){PodcastScreen(player){expanded=true};return@Column}
             if(player!=null) PlaybackStatus(player)
             if(loadingAudio) LinearProgressIndicator(Modifier.fillMaxWidth())
             LazyColumn(Modifier.weight(1f).fillMaxWidth(),contentPadding=PaddingValues(16.dp),verticalArrangement=Arrangement.spacedBy(8.dp)) {

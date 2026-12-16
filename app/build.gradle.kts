@@ -2,7 +2,7 @@ plugins { id("com.android.application"); id("org.jetbrains.kotlin.android"); id(
 android {
     namespace = "com.vicmusic.app"
     compileSdk = 35
-    defaultConfig { applicationId = "com.vicmusic.app"; minSdk = 24; targetSdk = 35; versionCode = 15; versionName = "3.2" }
+    defaultConfig { applicationId = "com.vicmusic.app"; minSdk = 24; targetSdk = 35; versionCode = 23; versionName = "3.6.1" }
     buildFeatures { compose = true }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     kotlinOptions { jvmTarget = "17" }
@@ -18,5 +18,6 @@ dependencies {
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.ui:ui")
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.8.7")
+    implementation("androidx.work:work-runtime-ktx:2.10.0")
     implementation("io.coil-kt:coil-compose:2.7.0")
 }

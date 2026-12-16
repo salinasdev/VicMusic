@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.vicmusic.app-mergeDebugResources-44:/values-pl/values-pl.xml",
+            "outputFile": "com.vicmusic.app-mergeDebugResources-55:/values-pl/values-pl.xml",
             "map": [
                 {
                     "source": "C:\\Users\\Víctor\\.gradle\\caches\\9.6.0\\transforms\\c450d7899e9e357697f8d5a398d736df\\transformed\\media3-exoplayer-1.5.1\\res\\values-pl\\values-pl.xml",
